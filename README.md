@@ -19,6 +19,7 @@ The installer copies these skills into `~/.codex/skills/`:
 - `translate-english-textbooks`
 - `build-ielts-reading-notes`
 - `build-ielts-vocabulary-notes`
+- `research-report-ui`
 
 Existing local copies with the same names are replaced, so installed skills update to the latest version from this repository.
 

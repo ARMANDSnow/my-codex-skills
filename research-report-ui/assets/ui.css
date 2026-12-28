@@ -1,0 +1,36 @@
+/* Optional visual tokens. Scope to a page, or map the values to an existing theme. */
+[data-rr-ui="paper"], [data-rr-ui="data"] {
+  --rr-title-font: "Source Han Serif SC","Songti SC","Noto Serif CJK SC",STSong,Georgia,serif;
+  --rr-body-font: -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --rr-code-font: ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --rr-bg: #faf9f5;
+  --rr-surface: #fffefa;
+  --rr-ink: #26231f;
+  --rr-secondary: #605c55;
+  --rr-line: #e3dfd5;
+  --rr-accent: #bd5838;
+  --rr-accent-text: #944325;
+  --rr-tint: #f4e5dc;
+  --rr-max: 1360px;
+  --rr-gutter: clamp(18px,4.8vw,86px);
+  --rr-gap: clamp(16px,2.2vw,32px);
+  --rr-title-size: clamp(1.75rem,3vw,2.375rem);
+  --rr-body-size: 1rem;
+  --rr-leading: 1.7;
+  --rr-radius: 7px;
+}
+[data-rr-ui="data"] {
+  --rr-title-font: Georgia,"Songti SC","Noto Serif CJK SC","Source Han Serif SC",STSong,serif;
+  --rr-bg: #faf9f6;
+  --rr-ink: #292925;
+  --rr-secondary: #686860;
+  --rr-line: #deddd5;
+  --rr-accent: #d97757;
+  --rr-accent-text: #ab492e;
+  --rr-tint: #f6eae3;
+  --rr-positive: #266552;
+  --rr-max: 1550px;
+  --rr-gutter: clamp(16px,4vw,72px);
+  --rr-body-size: .875rem;
+  --rr-leading: 1.55;
+}

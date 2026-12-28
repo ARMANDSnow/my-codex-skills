@@ -10,6 +10,7 @@ SKILLS=(
   "translate-english-textbooks"
   "build-ielts-reading-notes"
   "build-ielts-vocabulary-notes"
+  "research-report-ui"
 )
 
 mkdir -p "$DEST_ROOT"
